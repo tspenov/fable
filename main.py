@@ -37,7 +37,7 @@ I'm Fable, and I create magical stories just for you!
    3. I'll create a wonderful adventure for you
    4. You can make choices to shape the story!
 
-🌍 I speak English, Spanish, Bulgarian, and Catalan
+🌍 I speak English, Spanish, and Bulgarian
    (I'll detect which language you speak)
 
 Press Ctrl+C anytime to exit.
@@ -49,7 +49,7 @@ Let's begin your adventure! ✨
 WELCOME_MESSAGE_SPOKEN = """
 Welcome, young adventurer! I'm Fable, and I create magical stories just for you!
 Press Enter when you want to speak, and tell me what kind of story you'd like.
-I speak English, Spanish, Bulgarian, and Catalan. Let's begin your adventure!
+I speak English, Spanish, and Bulgarian. Let's begin your adventure!
 """
 
 

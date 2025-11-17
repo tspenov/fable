@@ -52,7 +52,7 @@ class StoryEngine:
         Set the language for the story.
         
         Args:
-            language_code: Language code (eng, spa, bul, cat)
+            language_code: Language code (eng, spa, bul)
         """
         self.language_code = language_code
         print(f"🌍 Language set to: {language_code}")

@@ -76,7 +76,6 @@ LANGUAGE_INSTRUCTIONS = {
     "eng": "\n\nPlease respond in English.",
     "spa": "\n\nPor favor responde en español (Spanish).",
     "bul": "\n\nМоля, отговори на български (Bulgarian).",
-    "cat": "\n\nSi us plau respon en català (Catalan).",
 }
 
 
@@ -107,7 +106,7 @@ def get_system_prompt(language_code: str = "eng") -> str:
     Get the complete system prompt with language instruction.
     
     Args:
-        language_code: Language code (eng, spa, bul, cat)
+        language_code: Language code (eng, spa, bul)
     
     Returns:
         Complete system prompt

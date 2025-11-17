@@ -76,12 +76,6 @@ python main.py
 3. Слушай приказката
 4. Continue in Bulgarian
 
-**Catalan:**
-1. Press Enter
-2. Say: "Explica'm un conte sobre una fada màgica"
-3. Escolta el conte
-4. Continue in Catalan
-
 ## Interaction Flow
 
 ```

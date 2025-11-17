@@ -5,7 +5,7 @@ An interactive AI storytelling companion for children that listens, creates safe
 ## ✨ Features
 
 - **Voice Interaction**: Speak naturally, the app understands you
-- **Multilingual Support**: Automatically detects and responds in English, Spanish, Bulgarian, or Catalan
+- **Multilingual Support**: Automatically detects and responds in English, Spanish, or Bulgarian
 - **Interactive Stories**: Make choices that shape the story
 - **Safety First**: Built-in guardrails ensure age-appropriate content (ages 4-10)
 - **Child-Friendly Voice**: Natural, warm narration using ElevenLabs TTS
@@ -80,7 +80,6 @@ The app automatically detects the language from your first input:
 - 🇬🇧 English
 - 🇪🇸 Spanish
 - 🇧🇬 Bulgarian
-- 🇨🇦 Catalan (if supported by ElevenLabs)
 
 The entire story will continue in the detected language.
 
